@@ -1,0 +1,14 @@
+/* Personalización de la tabla */
+.table-hover tbody tr:hover {
+    background-color: #fdf2e9 !important; /* Un tono crema suave */
+    transition: 0.3s;
+}
+
+/* Estilo para el encabezado del formulario */
+#contacto h3 {
+    color: #0d6efd;
+    border-bottom: 2px solid #0d6efd;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
